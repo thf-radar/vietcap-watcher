@@ -1,0 +1,43 @@
+{
+  "schemaVersion": "1.0.0",
+  "configVersion": 2,
+  "updatedAt": "2026-12-19T08:52:00+07:00",
+  "description": "Cấu hình điều khiển từ xa cho app Android Vietcap Watcher — sửa tại đây là điện thoại tự cập nhật quy tắc mà không cần build lại APK.",
+  "globalSettings": {
+    "scanThrottleMs": 4000,
+    "realisticAskMultiplier": 1.15,
+    "bidDropThresholdPct": 20.0,
+    "lowBidRatioPct": 55.0
+  },
+  "watchlist": [
+    {
+      "symbol": "WCM1125",
+      "type": "OTC_PRE_IPO",
+      "targetBuyPrice": 40000,
+      "watchLowerZone": 38000,
+      "watchUpperZone": 41000,
+      "bidDropThresholdPct": 20.0,
+      "lowBidRatioPct": 55.0,
+      "note": "Chờ đợt xả ESOP T4–T5/2027 quanh vùng nền lịch sử T4–T7/2026 (38k–41k)."
+    },
+    {
+      "symbol": "MSN",
+      "type": "LISTED",
+      "targetBuyPrice": 62000,
+      "note": "Công ty mẹ WinCommerce — đối chiếu sức khỏe hệ sinh thái Masan."
+    },
+    {
+      "symbol": "MCH",
+      "type": "LISTED",
+      "targetBuyPrice": 110000,
+      "note": "Masan Consumer — RSI14 đang quá bán sâu (28.0), theo dõi cùng WCM1125."
+    }
+  ],
+  "parserHints": {
+    "bidVolumeRegex": "M\\s*([0-9][0-9.,]*)",
+    "askVolumeRegex": "B\\s*([0-9][0-9.,]*)",
+    "volume30dRegex": "KLGD\\s*30\\s*ng[aà]y[^\\d]*([0-9][0-9.,]*)",
+    "value30dRegex": "GTGD\\s*30\\s*ng[aà]y[^\\d]*([0-9][0-9.,]*)"
+  },
+  "notes": "Không lưu Telegram Bot Token hoặc mật khẩu tại file này nếu host công khai."
+}
