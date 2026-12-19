@@ -1,13 +1,13 @@
 {
   "schemaVersion": "1.0.0",
-  "latestVersionCode": 5,
-  "latestVersionName": "1.0.4",
+  "latestVersionCode": 6,
+  "latestVersionName": "1.1.0",
   "minSupportedVersionCode": 1,
-  "apkUrl": "https://github.com/thanhfph-ui/vietcap-watcher/releases/latest/download/VietcapWatcher-v1.0.4.apk",
-  "sha256": "25490a95e51e8282fc57f86d833cb76acd05c1296b6abfd1e338183f7df43fff",
-  "fileSizeMb": 47.02,
-  "releasedAt": "2026-12-19T09:23:00+07:00",
+  "apkUrl": "https://github.com/thanhfph-ui/vietcap-watcher/releases/latest/download/VietcapWatcher-v1.1.0.apk",
+  "sha256": "58dba4e614c9b47409cc6f6d9780ac2f46ef52511f787abd329cb7c9803dd6cb",
+  "fileSizeMb": 47.03,
+  "releasedAt": "2026-12-19T09:53:00+07:00",
   "changelog": [
-    "Bản 1.0.4: Tích hợp sẵn Hub URL toàn cầu https://thanhfph-ui.github.io/vietcap-watcher — hoạt động mọi lúc mọi nơi trên cả 4G/5G và mọi Wi-Fi."
+    "Bản 1.1.0: Thiết kế lại giao diện Dark Navy / Gold hiện đại (thẻ KPI 2x2 trực quan, fix chuẩn thanh trạng thái Android 15/16) và thay icon ứng dụng mới (biểu đồ nến + radar vàng xanh lục)."
   ]
 }
